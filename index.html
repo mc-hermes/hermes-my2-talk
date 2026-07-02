@@ -150,7 +150,8 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   &#9633; used ChatGPT this week<br>
   &#9633; asked it the same thing twice<br>
   &#9633; built something with AI<br>
-  &#9633; run an <span class="accent">agent</span> for &gt; a week</div>
+  &#9633; run an <span class="accent">agent</span> for &gt; a week<br>
+  &#9633; <span class="accent">none of the above</span> &mdash; sell me</div>
 </section>
 
 <!-- ============ S5 · BIRD'S EYE: THE WHOLE TALK ============ -->
@@ -205,6 +206,14 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   </div>
   <p class="sub">Exactly how a new hire becomes a great hire. Same brain — day 90 just knows more.</p>
 </section>
+
+<!-- ============ S8b · WAR STORY ============ -->
+<section class="slide bg-blue" data-part="Why Agents">
+  <div class="kicker">Real example &middot; two months in</div>
+  <h2>Last week it <span class="accent">processed 40 emails</span>, pulled the 3 that mattered, and drafted replies in my voice.</h2>
+  <p class="sub">Inbox triage. Client follow-ups. Invoice tracking. The kind of work that used to eat my Sunday evenings — now it runs twice a day while I'm doing something else.</p>
+</section>
+
 <!-- ============ S9 · BIRD'S EYE: FOUR PARTS ============ -->
 <section class="slide bg-blue" data-part="How Agents Think">
   <div class="kicker">Bird's eye &middot; every agent, ever</div>
@@ -263,9 +272,9 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
 
 <!-- ============ S15 · WHAT IS HERMES ============ -->
 <section class="slide bg-paper" data-part="Meet Hermes">
-  <div class="kicker">Nous Research &middot; launched Feb 2026 &middot; free &amp; open source</div>
+  <div class="kicker">Nous Research &middot; repo est. July 2025 &middot; v1.0 Feb 2026 &middot; free &amp; open source</div>
   <h1 style="font-size:clamp(40px,7vw,120px)">The agent that<br><span class="accent">grows with you</span></h1>
-  <p class="sub">180k+ GitHub stars in 4 months — the fastest-growing agent framework of 2026. Yours to keep, read, and change.</p>
+  <p class="sub">207k+ GitHub stars. MIT licensed. Yours to keep, read, and change.</p>
   <div class="logo-row"><span class="logo-ph">NOUS MARK</span><span class="tag">github.com/NousResearch/hermes-agent</span></div>
 </section>
 
@@ -277,6 +286,7 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
     <div class="big-mono" style="line-height:1.9">
       DO&nbsp;&nbsp;&nbsp;&nbsp; a real task, with real hands<br>
       NOTICE&nbsp; a lesson worth keeping<br>
+      &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span style="font-weight:400;font-size:70%">(a cheap reviewer brain runs after each turn: "anything worth saving?")</span><br>
       SAVE&nbsp;&nbsp; a note &middot; a playbook &middot; the diary<br>
       <span class="accent">BETTER&nbsp; next time, automatically</span>
     </div>
@@ -317,6 +327,7 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   <h1 style="font-size:clamp(40px,7vw,120px)">Watch it <span class="accent">learn</span></h1>
   <p class="sub">One task. Then we open the notebook and read what it wrote.</p>
   <div class="tag fill-y" style="margin-top:3vh">PREDICT: will it save a note — or a playbook?</div>
+  <div class="notes">FALLBACK: If demo fails — open ~/.hermes/memories/ and show the actual memory file. Read out 3-4 real entries from past sessions. Then open ~/.hermes/skills/ and show a real skill card. The point isn't the live run — it's that the notebook IS a plain-text folder they can read.</div>
 </section>
 <!-- ============ S22 · BIRD'S EYE: ONE BRAIN MANY DOORS ============ -->
 <section class="slide bg-red" data-part="One Brain, Many Doors">
@@ -347,7 +358,7 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
 <section class="slide bg-red" data-part="One Brain, Many Doors">
   <div class="kicker">The doors</div>
   <h2>Text it like<br>a <span class="accent">person</span></h2>
-  <div class="big-mono" style="margin-top:2vh;line-height:1.8">Telegram &middot; WhatsApp &middot; Discord &middot; Slack &middot; Signal &middot; SMS &middot; Email &middot; Teams &hellip;20+ doors</div>
+  <div class="big-mono" style="margin-top:2vh;line-height:1.8">Telegram &middot; WhatsApp &middot; Discord &middot; Slack &middot; Signal &middot; SMS &middot; Email &middot; Teams &hellip;a dozen+ doors, plus MCP for everything else</div>
   <p class="sub">Same helper, same notebook, every door.</p>
 </section>
 
@@ -370,6 +381,7 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   <div class="kicker">Live demo 2 &middot; the resident helper</div>
   <h1 style="font-size:clamp(40px,7vw,120px)">Agent in my <span class="accent">pocket</span></h1>
   <p class="sub">Phone mirrored. Telegram open. The far-away home does the work.</p>
+  <div class="notes">FALLBACK: If phone mirror fails — show screenshots of real Telegram conversations with Hermes (prep 3-4 beforehand). If VPS is unreachable — show the exact same conversation from the local session log (~/.hermes/sessions/). The story is the same either way: "I texted it, it did work, I got the answer."</div>
 </section>
 
 <!-- ============ S28 · QUIZ ============ -->
@@ -390,7 +402,7 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   &times; same steps every time &rarr; write a script<br>
   &times; one question, one answer &rarr; chatbot's faster<br>
   &times; day-one access to important stuff &rarr; no<br>
-  &times; a forgetful brain &rarr; agents need a big desk</div>
+  &times; small context window &rarr; agent forgets mid-task. Look for 128k+ token brains.</div>
 </section>
 
 <!-- ============ S30 · RECAP ============ -->
@@ -418,6 +430,19 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   4 &middot; give it a personality<br>
   5 &middot; <span class="accent">watch it learn — the goosebump moment</span><br>
   6 &middot; the pro setup, if you're feeling brave</div>
+</section>
+
+<!-- ============ S31b · FAILURE MUSEUM ============ -->
+<section class="slide bg-red" data-part="Landing">
+  <div class="kicker">Before we build &middot; what bit me</div>
+  <h2>The failure <span class="accent">museum</span></h2>
+  <div class="big-mono" style="margin-top:2vh;line-height:1.9">
+  &times; pointed the face at the wrong address, blamed the wifi<br>
+  &times; skipped one setting &rarr; logged out every restart<br>
+  &times; closed the terminal, killed the door<br>
+  &times; bought the cheapest box &rarr; everything crawled<br>
+  &times; let a wrong "fact" sit in the notebook for a week</div>
+  <svg class="skyline"><use href="#klsky"/></svg>
 </section>
 
 <!-- ============ S32 · BREAK ============ -->
@@ -525,17 +550,6 @@ table.cmp th{font-family:var(--display);text-transform:uppercase;font-size:clamp
   <p class="sub" style="max-width:60ch">Freeze the desk for cache hits. Cheap brains for chores. Tidy the desk before it overflows. Fallbacks for rate limits. All switches, no code.</p>
 </section>
 
-<section class="slide bg-blue" data-part="Appendix · Optional Deep Dive">
-  <div class="deepdive-band">Optional deep dive</div>
-  <div class="kicker" style="margin-top:5vh">A12 &middot; the failure museum</div>
-  <h2>What <span class="accent">bit me</span></h2>
-  <div class="big-mono" style="margin-top:2vh;line-height:1.9">
-  &times; pointed the face at the wrong address, blamed the wifi<br>
-  &times; skipped one setting &rarr; logged out every restart<br>
-  &times; closed the terminal, killed the door<br>
-  &times; bought the cheapest box &rarr; everything crawled<br>
-  &times; let a wrong "fact" sit in the notebook for a week</div>
-</section>
 </main>
 <script>
 (function(){
